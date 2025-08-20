@@ -1,0 +1,9 @@
+server:
+  port: 8080
+database:
+  url: "postgres://postgres:postgres@localhost:5432/identity"
+redis:
+  addr: "localhost:6379"
+jwt:
+  secret: "ItsASecret"
+  expiry: 900 # 15 minutes in seconds
